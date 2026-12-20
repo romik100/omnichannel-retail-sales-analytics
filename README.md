@@ -165,15 +165,6 @@ The report includes interactive elements to support business exploration:
 ## 9. Repository Structure
 
 Omnichannel Retail Analytics/
-├── 01_Raw_Data
-    └── [DimChanel](../1_Raw_Data/DimChannel.csv)
-    └── [DimCustomer](../1_Raw_Data/DimCustomer.csv) 
-    └── [DimDate](../1_Raw_Data/DimDate.csv)
-    └── [DimGeography](../1_Raw_Data/DimGeography.csv)
-    └── [DimProduct](../1_Raw_Data/DimProduct.csv) 
-    └── [DimSelesperson](../1_Raw_Data/DimSalesperson.csv) 
-    └── [FactReturns](../1_Raw_Data/FactReturns.csv)
-    └── [FactSales](../1_Raw_Data/FactSales_Messy_Source.csv)
 ├── dashboard/
 │   └── Omnichannel Retail Sales Analytics.pbix
 │   └── Omnichannel Retail Sales Analytics.pdf
