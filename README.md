@@ -39,7 +39,8 @@ This project addresses these challenges by providing a consolidated analytical v
 |---|---|
 | Microsoft Power BI | Dashboard development and data visualisation |
 | DAX | KPI calculations and analytical measures |
-| Power Query | Excel | 
+| Power Query | Cleaning and transformation 
+| Excel | 
 
 ## 5. Dashboard Overview
 
