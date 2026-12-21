@@ -62,7 +62,7 @@ Provides a consolidated view of overall retail business performance.
 - Profit contribution by customer segment.
 - Monthly sales trends across multiple years.
 
-![Executive Overview](01_executive_overview-1.PNG)
+![Executive Overview](01_executive_overview.PNG)
 
 ### Page 2: Product & Sales Analysis
 
