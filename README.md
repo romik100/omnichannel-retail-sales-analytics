@@ -107,7 +107,8 @@ Examines customer contribution, purchasing behaviour, and product return perform
 - Monthly return trends.
 - Return quantities by return reason.
 
-![Customer and Return](03_customer_view.PNG) ,[](04_return_view.PNG), 
+![Customer and Return](03_customer_view.PNG)
+![Customer and Return](04_return_view.PNG)
 
 
 ## 6. Business Questions Addressed
